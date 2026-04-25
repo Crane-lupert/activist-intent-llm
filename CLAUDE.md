@@ -25,11 +25,12 @@ SEC Schedule 13D/13G 공시의 **"Item 4. Purpose of Transaction"** 섹션을 mu
 
 ### Day 1 — Pipeline + queue
 작업:
-- Repo 초기화 + shared-utils 설치
-- SEC queue 에 13D + 13G 요청 (Russell 3000 + outside universe 15D 있는 경우)
+- 환경 셋업 (`uv venv`, `uv pip install -e .`, `uv pip install -e D:/vscode/portfolio-coordination/shared-utils`, `.env` 작성)
+- SEC queue 에 13D + 13G 요청 (Russell 3000 + outside universe 13D 있는 경우)
 - Period: 2014-2024 (pre/post 2024-02 regime 비교 가능)
-- Parsing 코드: SGML/HTML → Item 4 추출
-- Saniy dry-run 10 건
+- Parsing 코드 (`src/activist_intent_llm/parse.py`): SGML/HTML → Item 4 추출
+- Sanity dry-run 10 건
+- 저녁 체크포인트 작성
 
 **Advance Gate (Day 1 EOD)**: 첫 500 건 fetch 완료, Item 4 추출 성공률 > 90%
 
