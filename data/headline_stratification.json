@@ -1,0 +1,182 @@
+{
+  "n_total_filings": 257,
+  "n_with_car": 71,
+  "by_filer_type": {
+    "activist": {
+      "n": 65,
+      "mean": 0.00685,
+      "std": 0.16244,
+      "min": -0.32061,
+      "max": 0.60728
+    },
+    "passive": {
+      "n": 6,
+      "mean": 0.04236,
+      "std": 0.07831,
+      "min": -0.08438,
+      "max": 0.15444
+    }
+  },
+  "by_intent_label": {
+    "strategic": {
+      "n": 33,
+      "mean": 0.02942,
+      "std": 0.17018,
+      "min": -0.26637,
+      "max": 0.60728
+    },
+    "unclear": {
+      "n": 3,
+      "mean": 0.12743,
+      "std": 0.13126,
+      "min": 0.02933,
+      "max": 0.27654
+    },
+    "hostile": {
+      "n": 6,
+      "mean": -0.02224,
+      "std": 0.18675,
+      "min": -0.32061,
+      "max": 0.16293
+    },
+    "pure_investment": {
+      "n": 27,
+      "mean": -0.00478,
+      "std": 0.12915,
+      "min": -0.25711,
+      "max": 0.19686
+    },
+    "passive_to_active": {
+      "n": 2,
+      "mean": -0.19562,
+      "std": 0.08039,
+      "min": -0.25246,
+      "max": -0.13877
+    }
+  },
+  "by_intent_x_filer_type": {
+    "strategic|activist": {
+      "n": 33,
+      "mean": 0.02942,
+      "std": 0.17018,
+      "min": -0.26637,
+      "max": 0.60728
+    },
+    "unclear|passive": {
+      "n": 2,
+      "mean": 0.05287,
+      "std": 0.03329,
+      "min": 0.02933,
+      "max": 0.07641
+    },
+    "hostile|activist": {
+      "n": 6,
+      "mean": -0.02224,
+      "std": 0.18675,
+      "min": -0.32061,
+      "max": 0.16293
+    },
+    "pure_investment|passive": {
+      "n": 4,
+      "mean": 0.03711,
+      "std": 0.09869,
+      "min": -0.08438,
+      "max": 0.15444
+    },
+    "pure_investment|activist": {
+      "n": 23,
+      "mean": -0.01206,
+      "std": 0.1342,
+      "min": -0.25711,
+      "max": 0.19686
+    },
+    "passive_to_active|activist": {
+      "n": 2,
+      "mean": -0.19562,
+      "std": 0.08039,
+      "min": -0.25246,
+      "max": -0.13877
+    },
+    "unclear|activist": {
+      "n": 1,
+      "mean": 0.27654,
+      "std": 0.0,
+      "min": 0.27654,
+      "max": 0.27654
+    }
+  },
+  "by_REFINED_x_filer_type": {
+    "strategic_substantive|activist": {
+      "n": 28,
+      "mean": 0.03038,
+      "std": 0.18315,
+      "min": -0.26637,
+      "max": 0.60728
+    },
+    "unclear|passive": {
+      "n": 2,
+      "mean": 0.05287,
+      "std": 0.03329,
+      "min": 0.02933,
+      "max": 0.07641
+    },
+    "hostile|activist": {
+      "n": 6,
+      "mean": -0.02224,
+      "std": 0.18675,
+      "min": -0.32061,
+      "max": 0.16293
+    },
+    "pure_investment|passive": {
+      "n": 4,
+      "mean": 0.03711,
+      "std": 0.09869,
+      "min": -0.08438,
+      "max": 0.15444
+    },
+    "strategic_boilerplate|activist": {
+      "n": 5,
+      "mean": 0.02402,
+      "std": 0.07241,
+      "min": -0.06849,
+      "max": 0.10519
+    },
+    "pure_investment|activist": {
+      "n": 23,
+      "mean": -0.01206,
+      "std": 0.1342,
+      "min": -0.25711,
+      "max": 0.19686
+    },
+    "passive_to_active|activist": {
+      "n": 2,
+      "mean": -0.19562,
+      "std": 0.08039,
+      "min": -0.25246,
+      "max": -0.13877
+    },
+    "unclear|activist": {
+      "n": 1,
+      "mean": 0.27654,
+      "std": 0.0,
+      "min": 0.27654,
+      "max": 0.27654
+    }
+  },
+  "strategic_subtype_x_filer_type": {
+    "activist|strategic_substantive": {
+      "n": 28,
+      "mean": 0.03038,
+      "std": 0.18315,
+      "min": -0.26637,
+      "max": 0.60728
+    },
+    "activist|strategic_boilerplate": {
+      "n": 5,
+      "mean": 0.02402,
+      "std": 0.07241,
+      "min": -0.06849,
+      "max": 0.10519
+    }
+  }
+}

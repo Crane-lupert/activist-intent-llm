@@ -1,0 +1,272 @@
+{
+  "0000902664-13-003665": {
+    "filer_cik": "0001553733",
+    "form": "SC 13D/A",
+    "issuer": "Holdings, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.9166666666666666,
+    "inherited": true
+  },
+  "0000902664-23-001209": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.8833333333333333,
+    "inherited": false
+  },
+  "0000902664-21-005428": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9166666666666666,
+    "inherited": false
+  },
+  "0000899140-22-000826": {
+    "filer_cik": "0001040273",
+    "form": "SC 13D",
+    "issuer": "Bath & Body Works, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.8833333333333333,
+    "inherited": false
+  },
+  "0001193805-22-000377": {
+    "filer_cik": "0001559771",
+    "form": "SC 13D",
+    "issuer": "BRC Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.8833333333333333,
+    "inherited": false
+  },
+  "0000902664-22-002522": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000921895-24-000526": {
+    "filer_cik": "0001517137",
+    "form": "SC 13D",
+    "issuer": "Alight, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9166666666666666,
+    "inherited": false
+  },
+  "0000902664-21-005385": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D",
+    "issuer": "Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9166666666666666,
+    "inherited": false
+  },
+  "0000902664-22-003339": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D",
+    "issuer": "New Relic, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000921895-24-002743": {
+    "filer_cik": "0001517137",
+    "form": "SC 13D/A",
+    "issuer": "Acacia Research Corporation",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": true
+  },
+  "0000902664-19-000156": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Box Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.8833333333333333,
+    "inherited": true
+  },
+  "0001193125-23-060708": {
+    "filer_cik": "0001040273",
+    "form": "SC 13D/A",
+    "issuer": "Bath & Body Works, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.8666666666666667,
+    "inherited": false
+  },
+  "0001104659-11-015401": {
+    "filer_cik": "0001166559",
+    "form": "SC 13D/A",
+    "issuer": "Berkshire Hathaway Inc.",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0001345471-23-000026": {
+    "filer_cik": "0001345471",
+    "form": "SC 13D/A",
+    "issuer": "INVESCO LTD.",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000921895-23-002758": {
+    "filer_cik": "0001559771",
+    "form": "SC 13D/A",
+    "issuer": "Upbound Group, Inc.",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.7999999999999999,
+    "inherited": false
+  },
+  "0001345471-23-000110": {
+    "filer_cik": "0001345471",
+    "form": "SC 13D/A",
+    "issuer": "THE WENDY’S COMPANY",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0001104659-14-002579": {
+    "filer_cik": "0001166559",
+    "form": "SC 13D/A",
+    "issuer": "Berkshire Hathaway Inc.",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0001345471-20-000036": {
+    "filer_cik": "0001345471",
+    "form": "SC 13D/A",
+    "issuer": "NVENT ELECTRIC PLC",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0001345471-19-000015": {
+    "filer_cik": "0001345471",
+    "form": "SC 13D/A",
+    "issuer": "SYSCO CORPORATION",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000899140-22-000759": {
+    "filer_cik": "0001040273",
+    "form": "SC 13D/A",
+    "issuer": "Cano Health, Inc.",
+    "ensemble_majority_label": "pure_investment",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.8333333333333334,
+    "inherited": true
+  },
+  "0000902664-20-000641": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Brands, Inc.",
+    "ensemble_majority_label": "hostile",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.9166666666666666,
+    "inherited": false
+  },
+  "0000902664-23-003367": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Freshpet, Inc.",
+    "ensemble_majority_label": "hostile",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9333333333333332,
+    "inherited": false
+  },
+  "0000902664-22-000728": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Inc.",
+    "ensemble_majority_label": "hostile",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000902664-23-003299": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Freshpet, Inc.",
+    "ensemble_majority_label": "hostile",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.9333333333333332,
+    "inherited": false
+  },
+  "0001193125-24-172349": {
+    "filer_cik": "0001067983",
+    "form": "SC 13D/A",
+    "issuer": "Berkshire Hathaway Inc.",
+    "ensemble_majority_label": "unclear",
+    "ensemble_disagreement": 0.0,
+    "ensemble_mean_confidence": 0.5666666666666668,
+    "inherited": true
+  },
+  "0000902664-23-003263": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Freshpet, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.8666666666666667,
+    "inherited": false
+  },
+  "0001193125-17-119646": {
+    "filer_cik": "0001572684",
+    "form": "SC 13D",
+    "issuer": "UCP, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.8833333333333333,
+    "inherited": false
+  },
+  "0000902664-22-005180": {
+    "filer_cik": "0001159159",
+    "form": "SC 13D/A",
+    "issuer": "Freshpet, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.9,
+    "inherited": false
+  },
+  "0000921895-23-000157": {
+    "filer_cik": "0001517137",
+    "form": "SC 13D/A",
+    "issuer": "Pediatrix Medical Group, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.7999999999999999,
+    "inherited": true
+  },
+  "0000899140-23-000443": {
+    "filer_cik": "0001040273",
+    "form": "SC 13D/A",
+    "issuer": "Bath & Body Works, Inc.",
+    "ensemble_majority_label": "strategic",
+    "ensemble_disagreement": 0.5793801642856949,
+    "ensemble_mean_confidence": 0.7666666666666666,
+    "inherited": false
+  }
+}

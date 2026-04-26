@@ -1,0 +1,129 @@
+{
+  "ts_utc": "2026-04-25T04:13:22.948633+00:00",
+  "n_attempted": 10,
+  "n_classified": 10,
+  "classify_errors": 0,
+  "model_used": "anthropic/claude-3.5-haiku",
+  "results": [
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-24-000218",
+      "filing_date": "2024-02-13",
+      "item4_chars": 1103,
+      "item4_preview": ".\n\nThe Reporting Persons originally acquired the securities reported herein for investment purposes.\n\nExcept as set forth herein, the Reporting Persons have no present plans or proposals that\n relate to or would result in any of the matters set forth in subparagraphs (a) – (j) of Item 4 of Schedule ",
+      "intent_label": "pure_investment",
+      "confidence": 0.9,
+      "rationale": "Standard boilerplate language indicating investment-only intent, no operational engagement plans, potential future trading flexibility",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D/A",
+      "accession": "0001193125-23-060708",
+      "filing_date": "2023-03-06",
+      "item4_chars": 497,
+      "item4_preview": ". \nItem 4 of the Schedule 13D is hereby amended to include the following: \n \nOn March 6, the Issuer issued a\npress release announcing the appointment, effective March 10, 2023, of Thomas Kuhn to the Board. Mr. Kuhn was introduced and recommended to the Issuer by the Reporting Persons. In light of th",
+      "intent_label": "strategic",
+      "confidence": 0.85,
+      "rationale": "Filer recommended board candidate and engaged with company management, indicating strategic intent beyond passive investment",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D/A",
+      "accession": "0000899140-23-000443",
+      "filing_date": "2023-02-22",
+      "item4_chars": 284,
+      "item4_preview": ". \nItem 4 of the Original Schedule 13D is hereby amended to include the following:\n\nOn February 22, 2023, Mr. Loeb sent a letter to the Board of Directors of the Issuer. A copy of the letter is attached as Exhibit 3 hereto and incorporated by reference in this Item 4 in its entirety.",
+      "intent_label": "strategic",
+      "confidence": 0.8,
+      "rationale": "Letter sent to Board of Directors suggests intent to engage management and potentially influence company strategy",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-22-000826",
+      "filing_date": "2022-12-08",
+      "item4_chars": 2306,
+      "item4_preview": ".\n\nThe Reporting Persons originally acquired the securities reported herein for investment purposes.\n\nThe Reporting Persons have significant experience in advising public companies on matters of corporate governance, board composition and capital allocation. The Reporting Persons believe that certai",
+      "intent_label": "strategic",
+      "confidence": 0.9,
+      "rationale": "Detailed critique of governance, compensation, and board composition with explicit intent to influence company strategy and potential board changes",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0001193125-22-070054",
+      "filing_date": "2022-03-09",
+      "item4_chars": 3182,
+      "item4_preview": ". \n \nThe Reporting Persons originally acquired the securities reported herein for investment purposes. \n\nThe Reporting Persons have confidence in the Issuers operating strategy and management team. However given recent developments at the\nIssuer and taking into account the markets largely unfavora",
+      "intent_label": "strategic",
+      "confidence": 0.9,
+      "rationale": "Seeks strategic review, sale process, potential board changes to maximize shareholder value, explicit engagement intent with management/board",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-21-000709",
+      "filing_date": "2021-11-04",
+      "item4_chars": 2099,
+      "item4_preview": ".\n\nThe Reporting Persons acquired the securities reported herein for investment purposes.\n\nThe Reporting Persons do not currently have any plans or proposals with respect to:\n\n(a) Except as set forth below in this Item 4, the acquisition of additional securities of\n the Issuer, or the disposition of",
+      "intent_label": "pure_investment",
+      "confidence": 0.95,
+      "rationale": "Explicit statement of investment-only purpose, no intent to change management or corporate strategy, only passive review of investment",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-21-000570",
+      "filing_date": "2021-07-12",
+      "item4_chars": 2117,
+      "item4_preview": ".\n\nThe Reporting Persons acquired the securities reported herein for investment purposes.\n\nThe Reporting Persons do not currently have any plans or proposals with respect to:\n\n(a) Except as set forth below in this Item 4, the acquisition of additional securities of the Issuer, or the disposition of ",
+      "intent_label": "pure_investment",
+      "confidence": 0.95,
+      "rationale": "Explicit statement of investment purpose, no intent to change management or corporate strategy, only potential future trading actions",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-004573",
+      "filing_date": "2023-08-23",
+      "item4_chars": 508,
+      "item4_preview": ".\n\n \n\n \n\nItem 4 of the Schedule 13D is hereby amended and supplemented as follows:\n\n \n\nOn August 21, 2023, JANA entered\ninto a cooperation agreement with the Issuer (the “\nCooperation Agreement\n”). The full text of the Cooperation Agreement\nis included as \nExhibit M\n to this Amendment No. 8 by refer",
+      "intent_label": "strategic",
+      "confidence": 0.9,
+      "rationale": "JANA entered cooperation agreement, indicating intent to engage management and discuss company strategy",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-23-003840",
+      "filing_date": "2023-07-06",
+      "item4_chars": 2467,
+      "item4_preview": ".\n\n \n\n \n\nThe Reporting Person acquired the Shares because it believes the Shares are undervalued and represent an attractive investment opportunity.\n\n \n\nOn July 6, 2023, JANA entered into a voting agreement with the Issuer (the\n“\nVoting Agreement\n”), pursuant to which Scott Ostfeld, a Managing Partn",
+      "intent_label": "strategic",
+      "confidence": 0.9,
+      "rationale": "Explicit board engagement via voting agreement, intent to influence strategy, potential director appointment, and stated goal of increasing stockholder value",
+      "model": "anthropic/claude-3.5-haiku"
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-003367",
+      "filing_date": "2023-06-01",
+      "item4_chars": 1155,
+      "item4_preview": ".\n\n \n\nItem 4 is hereby amended and supplemented with the addition of the following:\n\n \n\nOn June 1, 2023, JANA and its affiliates filed a verified complaint (the “\nVerified Complaint\n”) in the Chancery Court in the State of Delaware against each member of the Board and the Issuer.  In the Verified Co",
+      "intent_label": "hostile",
+      "confidence": 0.95,
+      "rationale": "Filed lawsuit against board, seeking to compel director changes and challenging board's composition, indicating active opposition to current management",
+      "model": "anthropic/claude-3.5-haiku"
+    }
+  ]
+}

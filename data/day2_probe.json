@@ -1,0 +1,1853 @@
+{
+  "ts_utc": "2026-04-25T04:28:49.817034+00:00",
+  "n_filings": 50,
+  "models": [
+    "anthropic/claude-3.5-haiku",
+    "meta-llama/llama-3.3-70b-instruct",
+    "openai/gpt-4o-mini"
+  ],
+  "cost": {
+    "delta_total_usd": 0.120795,
+    "delta_project_Y_usd": 0.045634,
+    "per_filing_usd": 0.002416,
+    "by_model_usd": {
+      "anthropic/claude-3.5-haiku": 0.034257,
+      "meta-llama/llama-3.3-70b-instruct": 0.006168,
+      "openai/gpt-4o-mini": 0.012497
+    },
+    "tokens_in_by_model": {
+      "anthropic/claude-3.5-haiku": 29801,
+      "meta-llama/llama-3.3-70b-instruct": 26956,
+      "openai/gpt-4o-mini": 66160
+    },
+    "tokens_out_by_model": {
+      "anthropic/claude-3.5-haiku": 2604,
+      "meta-llama/llama-3.3-70b-instruct": 1534,
+      "openai/gpt-4o-mini": 4289
+    },
+    "n_api_calls": 300
+  },
+  "labels": {
+    "majority_label_dist": {
+      "pure_investment": 15,
+      "strategic": 30,
+      "hostile": 5
+    },
+    "weighted_label_dist": {
+      "pure_investment": 15,
+      "strategic": 30,
+      "hostile": 5
+    }
+  },
+  "disagreement": {
+    "mean": 0.0695,
+    "unanimous": 44,
+    "high_ge_0_6": 0,
+    "p25": 0.0,
+    "p50": 0.0,
+    "p75": 0.0
+  },
+  "elapsed_sec": 329.0,
+  "results": [
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-24-000218",
+      "filing_date": "2024-02-13",
+      "item4_chars": 1103,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8666666666666667,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Standard boilerplate language indicating investment-only intent, no operational engagement plans, potential future trading flexibility"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.8,
+            "rationale": "investment purposes, no operational engagement intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates the securities were acquired for investment purposes and discusses future actions without operational engagement intent."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D/A",
+      "accession": "0001193125-23-060708",
+      "filing_date": "2023-03-06",
+      "item4_chars": 497,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8666666666666667,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "Filer recommended board candidate and engaged with company management, indicating strategic intent beyond passive investment"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer recommended board member, previously intended to nominate candidates"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates engagement with management through the recommendation of a board member, suggesting strategic involvement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D/A",
+      "accession": "0000899140-23-000443",
+      "filing_date": "2023-02-22",
+      "item4_chars": 284,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.7666666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "Letter sent to Board of Directors suggests intent to engage management and potentially influence company strategy"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "letter to Board of Directors"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "unclear",
+            "confidence": 0.7,
+            "rationale": "Text is too short and lacks specific intent; it references a letter without detailing its content or purpose."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-22-000826",
+      "filing_date": "2022-12-08",
+      "item4_chars": 2306,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Detailed critique of governance, compensation, and board composition with explicit intent to influence company strategy and potential board changes"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer expresses intent to engage management, critique governance practices, and potentially seek Board changes."
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to engage with management on governance and board composition, suggesting a strategic approach rather than pure investment."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0001193125-22-070054",
+      "filing_date": "2022-03-09",
+      "item4_chars": 3182,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Seeks strategic review, sale process, potential board changes to maximize shareholder value, explicit engagement intent with management/board"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer seeks strategic review, potential sale, and engagement with management"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management, suggests a strategic review, and discusses potential changes to maximize shareholder value."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-21-000709",
+      "filing_date": "2021-11-04",
+      "item4_chars": 2099,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.95,
+            "rationale": "Explicit statement of investment-only purpose, no intent to change management or corporate strategy, only passive review of investment"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "investment purposes, no operational engagement intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates the acquisition was for investment purposes with no current plans for operational engagement or changes."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001040273",
+      "form": "SC 13D",
+      "accession": "0000899140-21-000570",
+      "filing_date": "2021-07-12",
+      "item4_chars": 2117,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.95,
+            "rationale": "Explicit statement of investment purposes, no intent to change management/strategy, only potential future trading based on market conditions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "investment purposes, no operational engagement intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates the acquisition was for investment purposes with no current plans for operational engagement or changes."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-004573",
+      "filing_date": "2023-08-23",
+      "item4_chars": 508,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA entered cooperation agreement, indicating intent to engage management and discuss company strategy"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "cooperation agreement with issuer"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The mention of a cooperation agreement indicates intent to engage with management and suggests potential strategic discussions."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-23-003840",
+      "filing_date": "2023-07-06",
+      "item4_chars": 2467,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Explicit board engagement via voting agreement, intent to influence strategy, board representation, and potential value creation actions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer states intent to engage management and influence corporate actions"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to engage with management and influence corporate actions, suggesting a strategic approach rather than purely investment."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-003367",
+      "filing_date": "2023-06-01",
+      "item4_chars": 1155,
+      "ensemble": {
+        "majority_label": "hostile",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9333333333333332,
+        "weighted_label": "hostile",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "Filed lawsuit against board, seeking to compel director changes and challenging board's composition, indicating active opposition to current management"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "explicit court complaint and demands for board changes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "The text describes a verified complaint against the Board, seeking to compel director elections, indicating a demand for board change."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-003322",
+      "filing_date": "2023-05-30",
+      "item4_chars": 876,
+      "ensemble": {
+        "majority_label": "hostile",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "hostile",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "Explicit board change demands, nomination of specific director candidates, challenging current board's actions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "explicit board change demands and nomination of new candidates"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "Explicitly states intent to propose nominees and demands board expansion, indicating a confrontational approach."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-003299",
+      "filing_date": "2023-05-25",
+      "item4_chars": 15667,
+      "ensemble": {
+        "majority_label": "hostile",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9333333333333332,
+        "weighted_label": "hostile",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "JANA explicitly criticizes board actions, demands board changes, and suggests current board is manipulating shareholder election process"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "explicit opposition, demands for board change, and accusations of fiduciary duty breaches"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "The text includes explicit demands for board changes, accusations of fiduciary duty breaches, and mentions of a proxy contest, indicating a hostile intent."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-003263",
+      "filing_date": "2023-05-24",
+      "item4_chars": 315,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.8666666666666667,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA issued a press release indicating intent to engage with company, suggesting active strategic involvement"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "issuer issued a letter via press release"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "unclear",
+            "confidence": 0.9,
+            "rationale": "Text is too short and lacks specific intent or details regarding the purpose of the transaction."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-23-001209",
+      "filing_date": "2023-02-03",
+      "item4_chars": 283,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "JANA signals intent to engage management, supports Board's value enhancement efforts, suggests active involvement in strategic process"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer engaged in dialogue with management and board"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates engagement with the Board and management, suggesting intent to influence strategy and enhance shareholder value."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-22-005180",
+      "filing_date": "2022-12-15",
+      "item4_chars": 206,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA explicitly states intent to solicit proxies, indicating active engagement to influence company strategy/board composition"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to solicit proxies"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "The intent to solicit proxies indicates a demand for change and potential opposition to current management."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-22-004337",
+      "filing_date": "2022-09-22",
+      "item4_chars": 2715,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicit intent to engage management on strategic value, capital allocation, operations, governance, and potential sale/value creation"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer intends to engage management and discuss strategy/capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management and discuss strategic matters, capital allocation, and governance, showing operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-22-003406",
+      "filing_date": "2022-06-27",
+      "item4_chars": 505,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.85,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "JANA entered cooperation agreement, indicating intent to engage with issuer's management on strategic matters"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "cooperation agreement with issuer"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "The mention of a cooperation agreement suggests intent to engage with management and discuss strategy."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-22-003339",
+      "filing_date": "2022-06-21",
+      "item4_chars": 3371,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "JANA negotiated board seats, withdrew prior nomination, seeks to influence corporate actions and increase stockholder value"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer states intent to engage management and influence corporate actions"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to engage with management and influence corporate actions, including proposing new directors, which aligns with strategic engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-22-002522",
+      "filing_date": "2022-04-12",
+      "item4_chars": 1249,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA negotiated board seat, withdrew prior nomination threat, indicating strategic engagement to influence company direction"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer engages with management, appoints board member"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates JANA's engagement with the Issuer to appoint a board member, suggesting intent to influence management and strategy."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-22-000728",
+      "filing_date": "2022-01-28",
+      "item4_chars": 886,
+      "ensemble": {
+        "majority_label": "hostile",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.9,
+        "weighted_label": "hostile",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA proposes board nominees and explicitly states intent to help evaluate stockholder value creation opportunities"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "explicit board change demands"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "The text indicates a nomination of candidates for board election, suggesting an intent to influence management and strategy."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-21-005432",
+      "filing_date": "2021-12-30",
+      "item4_chars": 986,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicit intent to engage management, discuss strategy, evaluate sale, board composition, and corporate governance changes"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to engage management, discuss strategy and capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management and the board on operational matters and governance, suggesting a strategic approach."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-21-005428",
+      "filing_date": "2021-12-30",
+      "item4_chars": 986,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicit intent to engage management, discuss strategy, evaluate sale, board composition, and corporate governance changes"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to engage management, discuss strategy and capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management and the board on operational matters and governance, suggesting a strategic approach."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-21-005385",
+      "filing_date": "2021-12-23",
+      "item4_chars": 2426,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicitly states intent to discuss strategic alternatives, board composition, and maximize shareholder value through engagement"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to engage management, discuss strategy and capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management and discuss strategies to maximize shareholder value, suggesting operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-21-001701",
+      "filing_date": "2021-03-02",
+      "item4_chars": 670,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA entered cooperation agreement with issuer, indicating intent to engage management and discuss strategy"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "cooperation agreement with issuer"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The mention of a cooperation agreement indicates intent to engage with management and discuss strategy."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-21-001066",
+      "filing_date": "2021-02-10",
+      "item4_chars": 2988,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicit intent to engage management, propose board nominees, discuss value creation strategies, and influence corporate actions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to engage management, discuss strategy/capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management and board, discuss strategy, and propose nominees, showing operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-20-002566",
+      "filing_date": "2020-07-02",
+      "item4_chars": 669,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA added two directors via cooperation agreement, indicating active strategic engagement with company management"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer announces board additions, implies engagement with management"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates engagement with management through board appointments, suggesting a strategic intent."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-20-002372",
+      "filing_date": "2020-06-11",
+      "item4_chars": 2330,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Explicitly states intent to discuss value maximization, board composition, and potentially propose new directors"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer intends to discuss strategy and capital allocation with management"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to engage with management and discuss strategies to maximize shareholder value, suggesting a strategic approach."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-20-001776",
+      "filing_date": "2020-04-09",
+      "item4_chars": 790,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8666666666666667,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Cooperation agreement indicates intent to engage management, discuss strategy, and collaborate on company direction"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "cooperation agreement and joint press release indicate engagement with management"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The mention of a cooperation agreement indicates intent to engage with management and suggests operational involvement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-20-000641",
+      "filing_date": "2020-02-03",
+      "item4_chars": 1125,
+      "ensemble": {
+        "majority_label": "hostile",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "hostile",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "hostile",
+            "confidence": 0.95,
+            "rationale": "JANA proposes multiple board nominees, indicating intent to challenge current board and potentially force strategic changes"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer proposes nominees for election to board of directors"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "hostile",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to propose nominees for election, suggesting a challenge to the current board, which aligns with hostile actions."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-19-004491",
+      "filing_date": "2019-12-04",
+      "item4_chars": 439,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.85,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "Indicates intent to engage with issuer regarding strategic review, including potential sale, beyond passive investment"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "filer intends to engage with Issuer regarding strategic review"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with the Issuer regarding a strategic review, suggesting operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-19-003598",
+      "filing_date": "2019-08-30",
+      "item4_chars": 2324,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Explicit intent to discuss sale, divestitures, capital allocation, operations, and board composition with management and board"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "explicit intent to engage management and discuss strategy/capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management on various operational matters, suggesting a strategic approach rather than purely investment."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D",
+      "accession": "0000902664-19-002735",
+      "filing_date": "2019-06-13",
+      "item4_chars": 2862,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "Explicit intent to engage management, discuss strategic alternatives, capital allocation, and potentially influence board composition"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer intends to engage management, discuss strategy and capital allocation"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text indicates intent to engage with management on strategic matters, including portfolio composition and capital allocation."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-19-000024",
+      "filing_date": "2019-01-04",
+      "item4_chars": 698,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "JANA appears to have a cooperation agreement with the issuer involving board director appointments, indicating active strategic engagement"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Cooperation Agreement Amendment, appointing New Independent Directors"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text discusses a Cooperation Agreement Amendment and the appointment of New Independent Directors, indicating intent to engage with management."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-18-003870",
+      "filing_date": "2018-10-29",
+      "item4_chars": 3863,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9166666666666666,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.95,
+            "rationale": "JANA seeks board representation via cooperation agreement, intending to add two independent directors and engage in board-level strategy discussions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Filer intends to engage with management, add new directors to the board"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "The text describes a Cooperation Agreement for board appointments and collaboration, indicating intent to engage with management."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001159159",
+      "form": "SC 13D/A",
+      "accession": "0000902664-18-003847",
+      "filing_date": "2018-10-26",
+      "item4_chars": 966,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 2,
+        "disagreement": 0.5793801642856949,
+        "mean_confidence": 0.8333333333333334,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "Confidentiality/standstill agreement suggests potential strategic engagement with management, indicating intent beyond passive investment"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "Confidentiality Agreement with standstill obligations implies engagement intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "unclear",
+            "confidence": 0.9,
+            "rationale": "Text is primarily about a confidentiality agreement with no clear intent or operational engagement stated."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001166559",
+      "form": "SC 13D/A",
+      "accession": "0001104659-17-002579",
+      "filing_date": "2017-01-17",
+      "item4_chars": 944,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Describes mechanical 10b5-1 sales plan for tax compliance, no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sales plan for tax compliance, no strategic intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text discusses a sales plan for shares without indicating any intent to engage with management or influence operations."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001166559",
+      "form": "SC 13D/A",
+      "accession": "0001104659-14-002579",
+      "filing_date": "2014-01-15",
+      "item4_chars": 947,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Describes mechanical 10b5-1 sales plan for tax compliance, with no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sales plan for tax compliance, no operational engagement intent"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text discusses a sales plan for compliance with tax rules, indicating an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001166559",
+      "form": "SC 13D/A",
+      "accession": "0001104659-11-015401",
+      "filing_date": "2011-03-18",
+      "item4_chars": 943,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Describes a structured Rule 10b5-1 sales plan for tax compliance, with no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sales plan for tax compliance"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text discusses a sales plan for compliance with tax rules, indicating a focus on investment without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001166559",
+      "form": "SC 13D/A",
+      "accession": "0001104659-08-018910",
+      "filing_date": "2008-03-20",
+      "item4_chars": 3761,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Rule 10b5-1 sales plan for tax compliance, no strategic engagement intent, purely mechanical investment disposition"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sales plan for tax compliance"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text describes a sales plan for compliance with tax rules, indicating an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0000950170-24-104437",
+      "filing_date": "2024-09-06",
+      "item4_chars": 12462,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8333333333333334,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "Peltz resigns from board but remains engaged, supports current CEO, maintains board representation via partners, seeks continued discussions"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "filer expresses intent to discuss future with company as Chairman Emeritus"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates Mr. Peltz's ongoing support for the CEO and the company, along with intentions for future discussions, suggesting strategic engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0000950170-24-095003",
+      "filing_date": "2024-08-09",
+      "item4_chars": 265,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management purpose, no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sale for portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates the sale was for portfolio management purposes, showing no intent for operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D",
+      "accession": "0000950170-24-073806",
+      "filing_date": "2024-06-14",
+      "item4_chars": 201,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management as sole purpose, indicating investment-only motivation without strategic engagement intent."
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management, suggesting an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000134",
+      "filing_date": "2023-08-23",
+      "item4_chars": 284,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of 'portfolio management purposes' with no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management purposes, showing no intent for operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000110",
+      "filing_date": "2023-06-02",
+      "item4_chars": 291,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of 'portfolio management purposes' with no strategic engagement language"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management, showing investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000108",
+      "filing_date": "2023-06-02",
+      "item4_chars": 823,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8333333333333334,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "Indicates intent to communicate with shareholders, explore plans, and potentially propose transactions, suggesting active strategic engagement"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.8,
+            "rationale": "filer may communicate with issuer and propose transactions"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to communicate with management and explore plans, suggesting operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000107",
+      "filing_date": "2023-06-02",
+      "item4_chars": 1769,
+      "ensemble": {
+        "majority_label": "strategic",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.8833333333333333,
+        "weighted_label": "strategic",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "Trian Partners actively managing board composition, appointing director, supporting new CEO strategy, indicating ongoing strategic engagement"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "strategic",
+            "confidence": 0.9,
+            "rationale": "filer engages with management, appoints director, discusses strategy"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "strategic",
+            "confidence": 0.85,
+            "rationale": "The text indicates intent to engage with management and support the Issuer's strategy, suggesting operational involvement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000065",
+      "filing_date": "2023-03-03",
+      "item4_chars": 286,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management purpose, no strategic engagement intent"
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "sales for portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management purposes, suggesting an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000061",
+      "filing_date": "2023-02-16",
+      "item4_chars": 210,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management as sole purpose, indicating passive investment intent without strategic engagement."
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management, suggesting an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000031",
+      "filing_date": "2023-01-31",
+      "item4_chars": 210,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management as sole purpose, indicating passive investment intent without strategic engagement."
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management, suggesting an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    },
+    {
+      "filer_cik": "0001345471",
+      "form": "SC 13D/A",
+      "accession": "0001345471-23-000026",
+      "filing_date": "2023-01-25",
+      "item4_chars": 210,
+      "ensemble": {
+        "majority_label": "pure_investment",
+        "majority_count": 3,
+        "disagreement": 0.0,
+        "mean_confidence": 0.9,
+        "weighted_label": "pure_investment",
+        "n_errors": 0,
+        "error_models": [],
+        "per_model": [
+          {
+            "model": "anthropic/claude-3.5-haiku",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "Explicit statement of portfolio management as sole purpose, indicating passive investment intent without strategic engagement."
+          },
+          {
+            "model": "meta-llama/llama-3.3-70b-instruct",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "portfolio management purposes"
+          },
+          {
+            "model": "openai/gpt-4o-mini",
+            "label": "pure_investment",
+            "confidence": 0.9,
+            "rationale": "The text indicates sales were for portfolio management, suggesting an investment-only intent without operational engagement."
+          }
+        ]
+      }
+    }
+  ]
+}

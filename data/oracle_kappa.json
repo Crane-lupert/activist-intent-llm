@@ -1,0 +1,128 @@
+{
+  "kappa": 0.5208,
+  "info": {
+    "n": 30,
+    "po": 0.6667,
+    "pe": 0.3044,
+    "confusion": {
+      "hostile|strategic": 2,
+      "strategic|strategic": 9,
+      "unclear|strategic": 6,
+      "pure_investment|pure_investment": 8,
+      "strategic|hostile": 2,
+      "hostile|hostile": 2,
+      "unclear|unclear": 1
+    },
+    "user_label_dist": {
+      "hostile": 4,
+      "strategic": 11,
+      "unclear": 7,
+      "pure_investment": 8
+    },
+    "ensemble_label_dist": {
+      "strategic": 17,
+      "pure_investment": 8,
+      "hostile": 4,
+      "unclear": 1
+    }
+  },
+  "n_paired": 30,
+  "n_blank": 0,
+  "n_invalid": 0,
+  "blanks": [],
+  "invalid": [],
+  "mismatches": [
+    {
+      "accession": "0000902664-13-003665",
+      "user_label": "hostile",
+      "ensemble_label": "strategic",
+      "issuer": "Holdings, Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "요구하는 톤, 현재 문제있음을 나타내는 부분 많음."
+    },
+    {
+      "accession": "0000921895-24-000526",
+      "user_label": "hostile",
+      "ensemble_label": "strategic",
+      "issuer": "Alight, Inc.",
+      "form": "SC 13D",
+      "ensemble_disagreement": 0.0,
+      "notes": "보드진 임명에 개입"
+    },
+    {
+      "accession": "0000902664-21-005385",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Inc.",
+      "form": "SC 13D",
+      "ensemble_disagreement": 0.0,
+      "notes": "서두만 보면 투자목적, 후술된 내용을 보면 strategic 목적"
+    },
+    {
+      "accession": "0000921895-24-002743",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Acacia Research Corporation",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.0,
+      "notes": "투자사가 이사 임명에 개입했는지 확인안됨."
+    },
+    {
+      "accession": "0000902664-19-000156",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Box Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.0,
+      "notes": "행정적 사실 서술 뿐"
+    },
+    {
+      "accession": "0000902664-20-000641",
+      "user_label": "strategic",
+      "ensemble_label": "hostile",
+      "issuer": "Brands, Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "'additional nominee'"
+    },
+    {
+      "accession": "0000902664-22-000728",
+      "user_label": "strategic",
+      "ensemble_label": "hostile",
+      "issuer": "Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "'JANA has nominated three nominees'"
+    },
+    {
+      "accession": "0000902664-23-003263",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Freshpet, Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "Press Release 만으로 판단 불가"
+    },
+    {
+      "accession": "0000921895-23-000157",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Pediatrix Medical Group, Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "보드진 변화 사실기술"
+    },
+    {
+      "accession": "0000899140-23-000443",
+      "user_label": "unclear",
+      "ensemble_label": "strategic",
+      "issuer": "Bath & Body Works, Inc.",
+      "form": "SC 13D/A",
+      "ensemble_disagreement": 0.5793801642856949,
+      "notes": "loeb이 투자사라면 strategic, 아니라면 사실기술에 불과하므로 unclear."
+    }
+  ],
+  "gate_passed_0_7": false,
+  "abandon_trigger_below_0_5": false
+}

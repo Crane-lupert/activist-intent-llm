@@ -1,0 +1,243 @@
+{
+  "summary": [
+    {
+      "name": "human_vs_ensemble",
+      "n": 30,
+      "kappa": 0.5208,
+      "po": 0.6667,
+      "pe": 0.3044
+    },
+    {
+      "name": "opus_vs_ensemble",
+      "n": 30,
+      "kappa": 0.6494,
+      "po": 0.7667,
+      "pe": 0.3344
+    },
+    {
+      "name": "human_vs_opus",
+      "n": 30,
+      "kappa": 0.4586,
+      "po": 0.6,
+      "pe": 0.2611
+    }
+  ],
+  "mismatches": {
+    "human_vs_ensemble": [
+      {
+        "accession": "0000902664-13-003665",
+        "human": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Holdings, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000921895-24-000526",
+        "human": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Alight, Inc.",
+        "form": "SC 13D"
+      },
+      {
+        "accession": "0000902664-21-005385",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Inc.",
+        "form": "SC 13D"
+      },
+      {
+        "accession": "0000921895-24-002743",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Acacia Research Corporation",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-19-000156",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Box Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-20-000641",
+        "human": "strategic",
+        "ensemble": "hostile",
+        "issuer": "Brands, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-000728",
+        "human": "strategic",
+        "ensemble": "hostile",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-23-003263",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Freshpet, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000921895-23-000157",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Pediatrix Medical Group, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000899140-23-000443",
+        "human": "unclear",
+        "ensemble": "strategic",
+        "issuer": "Bath & Body Works, Inc.",
+        "form": "SC 13D/A"
+      }
+    ],
+    "opus_vs_ensemble": [
+      {
+        "accession": "0000902664-13-003665",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Holdings, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-21-005428",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-002522",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000921895-24-000526",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Alight, Inc.",
+        "form": "SC 13D"
+      },
+      {
+        "accession": "0000921895-23-002758",
+        "opus": "strategic",
+        "ensemble": "pure_investment",
+        "issuer": "Upbound Group, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-23-003263",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Freshpet, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-005180",
+        "opus": "hostile",
+        "ensemble": "strategic",
+        "issuer": "Freshpet, Inc.",
+        "form": "SC 13D/A"
+      }
+    ],
+    "human_vs_opus": [
+      {
+        "accession": "0000902664-21-005428",
+        "human": "strategic",
+        "opus": "hostile",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-002522",
+        "human": "strategic",
+        "opus": "hostile",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-21-005385",
+        "human": "unclear",
+        "opus": "strategic",
+        "issuer": "Inc.",
+        "form": "SC 13D"
+      },
+      {
+        "accession": "0000921895-24-002743",
+        "human": "unclear",
+        "opus": "strategic",
+        "issuer": "Acacia Research Corporation",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-19-000156",
+        "human": "unclear",
+        "opus": "strategic",
+        "issuer": "Box Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000921895-23-002758",
+        "human": "pure_investment",
+        "opus": "strategic",
+        "issuer": "Upbound Group, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-20-000641",
+        "human": "strategic",
+        "opus": "hostile",
+        "issuer": "Brands, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-000728",
+        "human": "strategic",
+        "opus": "hostile",
+        "issuer": "Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-23-003263",
+        "human": "unclear",
+        "opus": "hostile",
+        "issuer": "Freshpet, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000902664-22-005180",
+        "human": "strategic",
+        "opus": "hostile",
+        "issuer": "Freshpet, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000921895-23-000157",
+        "human": "unclear",
+        "opus": "strategic",
+        "issuer": "Pediatrix Medical Group, Inc.",
+        "form": "SC 13D/A"
+      },
+      {
+        "accession": "0000899140-23-000443",
+        "human": "unclear",
+        "opus": "strategic",
+        "issuer": "Bath & Body Works, Inc.",
+        "form": "SC 13D/A"
+      }
+    ]
+  },
+  "gates": {
+    "day3_kappa_human_vs_ensemble_gt_0_7": false,
+    "abandon_human_vs_ensemble_lt_0_5": false,
+    "kappa_opus_vs_ensemble_gt_0_7": false,
+    "kappa_human_vs_opus_gt_0_7": false
+  },
+  "diagnosis_hint": "mixed signal — inspect mismatches by label-pair to identify which classes confuse which rater"
+}
