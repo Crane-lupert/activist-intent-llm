@@ -1,3 +1,14 @@
+> **⚠️ KILLED 2026-04-26 — DO NOT RESUME WITHOUT NEW REFERENCE-VALIDATION**
+>
+> This project was formally killed due to data-layer contract failures
+> (sample 257/20K target, κ 0.52/0.7 target, CAR coverage 65/257).
+> The CLAUDE.md content below describes the original plan; it is preserved
+> for reference but **not for execution**.
+>
+> Decision document: [kill_decision.md](kill_decision.md)
+> Postmortem (meta-harness): `D:\vscode\meta-harness\audits\2026-04-26-activist-intent-llm-killed-postmortem.md`
+> Resume conditions: `kill_decision.md` §5.
+
 # Project Y — 13D/13G Activist Intent LLM Classification
 
 ## Purpose
